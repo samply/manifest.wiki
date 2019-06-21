@@ -34,5 +34,5 @@
 
 ***
 ***
-> [jump to Samply repositories](https://github.com/samply)
-> [jump to Samply manifest](https://samply.github.io/manifest)
+**[jump to Samply repositories](https://github.com/samply)**
+**[jump to Samply manifest](https://samply.github.io/manifest)**
