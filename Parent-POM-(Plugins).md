@@ -9,7 +9,7 @@
 | maven-source-plugin			|KEEP   | <div>https://maven.apache.org/plugins/maven-source-plugin/</div>|
 | maven-site-plugin			|DISCARD| <div>https://maven.apache.org/plugins/maven-site-plugin/</div>|
 | maven-javadoc-plugin			|DISCARD| <div>https://maven.apache.org/plugins/maven-javadoc-plugin/</div>|
-| maven-enforcer-plugin			|???    | <div>https://maven.apache.org/enforcer/maven-enforcer-plugin/</div>|	 	 	 	 
+| maven-enforcer-plugin			|KEEP   | <div>https://maven.apache.org/enforcer/maven-enforcer-plugin/</div>|	 	 	 	 
 | maven-dependency-plugin		|???    | <div>https://maven.apache.org/plugins/maven-dependency-plugin/</div> <div>Usage depends on handling of transitive dependencies</div>|
 | maven-eclipse-plugin	 		|DISCARD| <div>https://maven.apache.org/plugins/maven-eclipse-plugin/</div> <div>RETIRED</div>|
 | gmaven-plugin	 			|DISCARD| <div>https://groovy.github.io/gmaven/</div>|
