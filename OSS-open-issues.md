@@ -9,5 +9,5 @@
 |Parent POM|<ul><li>All SAMPLY members check which plugins should be included [Plugins (POM)](https://github.com/samply/manifest/wiki/Parent-POM-(Plugins))</li><li>Java 8 as default</li><li>Do not include dependencies of libraries</li><li>Write versions of plugins as properties (IntelliJ-style)</li><li>Enforce to use only non-SNAPSHOT-versions in master & develop</li><li>Enforce checking Google code style when using Maven profile (for CI)</li><li>Do not include JUnit in Parent</li></ul>||
 |All POM's|Ordering of element according to https://maven.apache.org/developers/conventions/code.html#pom-code-convention||
 |Explicit Transitive Dependencies|||
-|CI tool|Start with GitHub Actions||
+|CI tool|Start with GitHub Actions|YES|
 
