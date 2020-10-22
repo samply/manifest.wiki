@@ -13,7 +13,7 @@
 | maven-dependency-plugin		|???    | <div>https://maven.apache.org/plugins/maven-dependency-plugin/</div> <div>Usage depends on handling of transitive dependencies</div>|
 | maven-eclipse-plugin	 		|DISCARD| <div>https://maven.apache.org/plugins/maven-eclipse-plugin/</div> <div>RETIRED</div>|
 | gmaven-plugin	 			|DISCARD| <div>https://groovy.github.io/gmaven/</div>|
-| license-maven-plugin	 		|???    | <div>https://www.mojohaus.org/license-maven-plugin/</div> <div>Usage depends on location of license</div>|
+| license-maven-plugin	 		|DISCARD| <div>https://www.mojohaus.org/license-maven-plugin/</div> <div>Usage depends on location of license</div>|
 | animal-sniffer-maven-plugin		|DISCARD| <div>https://www.mojohaus.org/animal-sniffer/animal-sniffer-maven-plugin/</div>|	 	 	 	 
 | maven-assembly-plugin			|KEEP   | <div>http://maven.apache.org/plugins/maven-assembly-plugin/</div>|
 | apache-rat-plugin			|KEEP   | <div>https://creadur.apache.org/rat/apache-rat-plugin/</div>|
