@@ -10,7 +10,7 @@
 | maven-site-plugin			|DISCARD| <div>https://maven.apache.org/plugins/maven-site-plugin/</div>|
 | maven-javadoc-plugin			|DISCARD| <div>https://maven.apache.org/plugins/maven-javadoc-plugin/</div>|
 | maven-enforcer-plugin			|KEEP   | <div>https://maven.apache.org/enforcer/maven-enforcer-plugin/</div>|	 	 	 	 
-| maven-dependency-plugin		|???    | <div>https://maven.apache.org/plugins/maven-dependency-plugin/</div> <div>Usage depends on handling of transitive dependencies</div>|
+| maven-dependency-plugin		|KEEP   | <div>https://maven.apache.org/plugins/maven-dependency-plugin/</div> <div>Usage depends on handling of transitive dependencies</div>|
 | maven-eclipse-plugin	 		|DISCARD| <div>https://maven.apache.org/plugins/maven-eclipse-plugin/</div> <div>RETIRED</div>|
 | gmaven-plugin	 			|DISCARD| <div>https://groovy.github.io/gmaven/</div>|
 | license-maven-plugin	 		|DISCARD| <div>https://www.mojohaus.org/license-maven-plugin/</div> <div>Usage depends on location of license</div>|
