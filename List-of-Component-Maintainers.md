@@ -2,8 +2,8 @@
 
 ## Current, Used Applications
 
-| Application                                                                        | Maintainer              | Deputy Maintainer    |
-|------------------------------------------------------------------------------------|-------------------------|----------------------|
+| Application                                                                        | Maintainer              | Deputy Maintainer    | Latest Release | Latest Release Date |
+|------------------------------------------------------------------------------------|-------------------------|----------------------|------------------|---------------------|
 | [adt2fhir](https://github.com/samply/adt2fhir)                                     | [Pierre Delpy][pd]      | –                    |
 | [bbmri-fhir-gen](https://github.com/samply/bbmri-fhir-gen)                         | [David Croft][dc].      | –                    |
 | [beam](https://github.com/samply/beam)                                             | [Tobias Kussel][tk]     | [Martin Lablans][ml] |
@@ -11,7 +11,7 @@
 | [blazectl](https://github.com/samply/blazectl)                                     | [Alexander Kiel][ak]    | –                    |
 | [icd-dictionary](https://github.com/samply/icd-dictionary)                         | [Alexander Kiel][ak]    | –                    |
 | [sample-locator](https://github.com/samply/sample-locator)                         | [Alexander Kiel][ak]    | [Thomas Köhler][tk]  |
-| [searchbroker](https://github.com/samply/searchbroker)                             | [Alexander Kiel][ak]    | –                    |
+| [searchbroker](https://github.com/samply/searchbroker)                             | [Alexander Kiel][ak]    | –                    | [v8.5.1](https://github.com/samply/searchbroker/releases/tag/v8.5.1) | 2022-09-27 |
 | [share-client](https://github.com/samply/share-client)                             | [David Juarez][dj]      | –                    |
 
 ## Other Components
