@@ -13,8 +13,6 @@
 | [sample-locator](https://github.com/samply/sample-locator)                         | [Alexander Kiel][ak]    | [Thomas Köhler][tk]  |
 | [searchbroker](https://github.com/samply/searchbroker)                             | [Alexander Kiel][ak]    | –                    |
 | [share-client](https://github.com/samply/share-client)                             | [David Juarez][dj]      | –                    |
-| [share-common](https://github.com/samply/share-common)                             | [David Juarez][dj]      | –                    |
-
 
 ## Other Components
 
@@ -32,6 +30,7 @@
 | [bridgehead](https://github.com/samply/bridgehead)                                 | [Patrick Skowronek][ps] | –                    |
 | [open-telekom-cloud](https://github.com/samply/open-telekom-cloud)                 | [Alexander Kiel][ak]    | –                    |
 | [sample-locator-deployment](https://github.com/samply/sample-locator-deployment)   | [David Croft][dc]       | –                    |
+| [share-common](https://github.com/samply/share-common)                             | [David Juarez][dj]      | –                    |
 | [store-fhir-adapter](https://github.com/samply/store-fhir-adapter)                 | [Patrick Skowronek][ps] | –                    |
 | [templer](https://github.com/samply/templer)                                       | [Martin Lablans][ml]    | –                    |
 
