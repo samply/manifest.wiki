@@ -13,6 +13,7 @@
 | [sample-locator](https://github.com/samply/sample-locator)                         | [Alexander Kiel][ak]    | [Thomas Köhler][tk]  |
 | [searchbroker](https://github.com/samply/searchbroker)                             | [Alexander Kiel][ak]    | –                    |
 | [share-client](https://github.com/samply/share-client)                             | [David Juarez][dj]      | –                    |
+| [share-common](https://github.com/samply/share-common)                             | [David Juarez][dj]      | –                    |
 
 
 ## Other Components
