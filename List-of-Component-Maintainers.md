@@ -7,10 +7,10 @@
 | [adt2fhir](https://github.com/samply/adt2fhir)                                     | [Pierre Delpy][pd]      | –                    |
 | [bbmri-fhir-gen](https://github.com/samply/bbmri-fhir-gen)                         | [David Croft][dc].      | –                    |
 | [beam](https://github.com/samply/beam)                                             | [Tobias Kussel][tk]     | [Martin Lablans][ml] |
-| [blaze](https://github.com/samply/blaze)                                           | [Alexander Kiel][ak]    | –                    |
+| [blaze](https://github.com/samply/blaze)                                           | [Alexander Kiel][ak]    | –                    | [v0.18.0](https://github.com/samply/blaze/releases/tag/v0.18.0) | 2022-09-22 |
 | [blazectl](https://github.com/samply/blazectl)                                     | [Alexander Kiel][ak]    | –                    |
 | [icd-dictionary](https://github.com/samply/icd-dictionary)                         | [Alexander Kiel][ak]    | –                    |
-| [sample-locator](https://github.com/samply/sample-locator)                         | [Alexander Kiel][ak]    | [Thomas Köhler][tk]  |
+| [sample-locator](https://github.com/samply/sample-locator)                         | [Alexander Kiel][ak]    | [Thomas Köhler][tk]  | [v2.4.0](https://github.com/samply/sample-locator/releases/tag/v2.4.0) | 2022-09-21 |
 | [searchbroker](https://github.com/samply/searchbroker)                             | [Alexander Kiel][ak]    | –                    | [v8.5.1](https://github.com/samply/searchbroker/releases/tag/v8.5.1) | 2022-09-27 |
 | [share-client](https://github.com/samply/share-client)                             | [David Juarez][dj]      | –                    |
 
