@@ -32,12 +32,16 @@
 | [directory-sync](https://github.com/samply/directory-sync)                         | [David Croft][dc]       | –                    |
 | [exliquid](https://github.com/samply/exliquid)                                     | [Alexander Kiel][ak]    | –                    |
 | [oncology-fhir-ig](https://github.com/samply/oncology-fhir-ig)                     | [Mohamed Lambarki][mo]  | –                    |
-| [open-telekom-cloud](https://github.com/samply/open-telekom-cloud)                 | [Alexander Kiel][ak]    | –                    |
 | [sample-locator-deployment](https://github.com/samply/sample-locator-deployment)   | [David Croft][dc]       | –                    |
 | [share-common](https://github.com/samply/share-common)                             | [David Juarez][dj]      | –                    |
 | [store-fhir-adapter](https://github.com/samply/store-fhir-adapter)                 | [Patrick Skowronek][ps] | –                    |
 | [templer](https://github.com/samply/templer)                                       | [Martin Lablans][ml]    | –                    |
 
+## Private Deployment
+
+| Deployment Project                                                                 | Maintainer              | Deputy Maintainer    |
+|------------------------------------------------------------------------------------|-------------------------|----------------------|
+| [open-telekom-cloud](https://github.com/samply/open-telekom-cloud)                 | [Alexander Kiel][ak]    | –                    |
 
 [ak]: <https://github.com/alexanderkiel>
 [dc]: <https://github.com/DavidCroftDKFZ>
