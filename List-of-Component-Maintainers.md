@@ -21,13 +21,17 @@
 | [auth-client](https://github.com/samply/auth-client)                               | [David Juarez][dj]      | –                    |
 | [auth-dto](https://github.com/samply/auth-dto)                                     | [David Juarez][dj]      | –                    |
 | [bbmri-auth-dto](https://github.com/samply/bbmri-auth-dto)                         | [David Juarez][dj]      | –                    |
-| [bbmri-fhir-ig](https://github.com/samply/bbmri-fhir-ig)                           | [David Croft][dc].      | –                    |
+| [bbmri-fhir-ig](https://github.com/samply/bbmri-fhir-ig)                           | [David Croft][dc]       | –                    |
 | [beam-connect](https://github.com/samply/beam-connect)                             | [Tobias Kussel][tk]     | [Martin Lablans][ml] |
 | [beam-demo](https://github.com/samply/beam-demo)                                   | [Tobias Kussel][tk]     | [Martin Lablans][ml] |
 | [beam-enroll](https://github.com/samply/beam-enroll)                               | [Tobias Kussel][tk]     | [Martin Lablans][ml] |
 | [Beam-file-transfer](https://github.com/samply/Beam-file-transfer)                 | [Meet Bhatt][mb]        | –                    |
 | [blaze-quality-reporting-ui](https://github.com/samply/blaze-quality-reporting-ui) | [Alexander Kiel][ak]    | –                    |
 | [bridgehead](https://github.com/samply/bridgehead)                                 | [Patrick Skowronek][ps] | –                    |
+| [dashboard-frontend](https://github.com/samply/dashboard-frontend)                 | [Patrick Skowronek][ps] | –                    |
+| [directory-sync](https://github.com/samply/directory-sync)                         | [David Croft][dc]       | –                    |
+| [exliquid](https://github.com/samply/exliquid)                                     | [Alexander Kiel][ak]    | –                    |
+| [oncology-fhir-ig](https://github.com/samply/oncology-fhir-ig)                     | [Mohamed Lambarki][mo]  | –                    |
 | [open-telekom-cloud](https://github.com/samply/open-telekom-cloud)                 | [Alexander Kiel][ak]    | –                    |
 | [sample-locator-deployment](https://github.com/samply/sample-locator-deployment)   | [David Croft][dc]       | –                    |
 | [share-common](https://github.com/samply/share-common)                             | [David Juarez][dj]      | –                    |
@@ -44,6 +48,7 @@
 [ps]: <https://github.com/patrickskowronekdkfz>
 [pd]: <https://github.com/PierreDelpy>
 [mb]: <https://github.com/meetb21397>
+[mo]: <https://github.com/MLambarki>
 
 ### [searchbroker-ui](https://github.com/samply/searchbroker-ui)
 * [Deniz T.](https://github.com/Zero5555)
