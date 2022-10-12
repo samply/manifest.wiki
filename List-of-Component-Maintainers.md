@@ -6,7 +6,7 @@
 |------------------------------------------------------------|----------------------|----------------------|------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
 | [adt2fhir](https://github.com/samply/adt2fhir)             | [Pierre Delpy][pd]   | –                    |
 | [bbmri-fhir-gen](https://github.com/samply/bbmri-fhir-gen) | [David Croft][dc].   | –                    |
-| [beam](https://github.com/samply/beam)                     | [Tobias Kussel][tk]  | [Martin Lablans][ml] | [![Build][beam-ci-badge]][beam-ci]|
+| [beam](https://github.com/samply/beam)                     | [Tobias Kussel][tk]  | [Martin Lablans][ml] | [![Build][beam-ci-badge]][beam-ci]                                                                                           |
 | [blaze](https://github.com/samply/blaze)                   | [Alexander Kiel][ak] | –                    | [![Build][blaze-ci-badge]][blaze-ci]<br/>[![Latest Release][blaze-rel-badge]][blaze-rel]                                     |
 | [blazectl](https://github.com/samply/blazectl)             | [Alexander Kiel][ak] | –                    | [![Build][blazectl-ci-badge]][blazectl-ci]<br/>[![Latest Release][blazectl-rel-badge]][blazectl-rel]                         |
 | [icd-dictionary](https://github.com/samply/icd-dictionary) | [Alexander Kiel][ak] | –                    | [![Build][icd-dictionary-ci-badge]][icd-dictionary-ci]<br/>[![Latest Release][icd-dictionary-rel-badge]][icd-dictionary-rel] |
