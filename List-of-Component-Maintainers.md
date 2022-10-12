@@ -53,7 +53,7 @@
 [pd]: <https://github.com/PierreDelpy>
 [mb]: <https://github.com/meetb21397>
 [mo]: <https://github.com/MLambarki>
-[tb]: <https://github.com/torbenner>
+[tb]: <https://github.com/torbrenner>
 
 ### [searchbroker-ui](https://github.com/samply/searchbroker-ui)
 * [Deniz T.](https://github.com/Zero5555)
