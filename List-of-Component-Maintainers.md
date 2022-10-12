@@ -2,17 +2,17 @@
 
 ## Current, Used Applications
 
-| Application                                                | Maintainer           | Deputy Maintainer    | Badges                                                                                                                   | Deploy Locations                                 |
-|------------------------------------------------------------|----------------------|----------------------|--------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
+| Application                                                | Maintainer           | Deputy Maintainer    | Badges                                                                                                                       | Deploy Locations                                 |
+|------------------------------------------------------------|----------------------|----------------------|------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
 | [adt2fhir](https://github.com/samply/adt2fhir)             | [Pierre Delpy][pd]   | –                    |
 | [bbmri-fhir-gen](https://github.com/samply/bbmri-fhir-gen) | [David Croft][dc].   | –                    |
 | [beam](https://github.com/samply/beam)                     | [Tobias Kussel][tk]  | [Martin Lablans][ml] |
-| [blaze](https://github.com/samply/blaze)                   | [Alexander Kiel][ak] | –                    | [![Build][blaze-ci-badge]][blaze-ci] [![Latest Release][blaze-rel-badge]][blaze-rel]                                     |
+| [blaze](https://github.com/samply/blaze)                   | [Alexander Kiel][ak] | –                    | [![Build][blaze-ci-badge]][blaze-ci]<br/>[![Latest Release][blaze-rel-badge]][blaze-rel]                                     |
 | [blazectl](https://github.com/samply/blazectl)             | [Alexander Kiel][ak] | –                    |
 | [icd-dictionary](https://github.com/samply/icd-dictionary) | [Alexander Kiel][ak] | –                    |
-| [sample-locator](https://github.com/samply/sample-locator) | [Alexander Kiel][ak] | [Thomas Köhler][tk]  | [![Build][sample-locator-ci-badge]][sample-locator-ci] [![Latest Release][sample-locator-rel-badge]][sample-locator-rel] | [Sample Locator](https://samplelocator.bbmri.de) |
-| [searchbroker](https://github.com/samply/searchbroker)     | [Alexander Kiel][ak] | –                    | [![Build][searchbroker-ci-badge]][searchbroker-ci] [![Build][searchbroker-rel-badge]][searchbroker-rel]                  | [Sample Locator](https://samplelocator.bbmri.de) |
-| [share-client](https://github.com/samply/share-client)     | [David Juarez][dj]   | –                    | [![Build][share-client-ci-badge]][share-client-ci] [![Build][share-client-rel-badge]][share-client-rel]                  |
+| [sample-locator](https://github.com/samply/sample-locator) | [Alexander Kiel][ak] | [Thomas Köhler][tk]  | [![Build][sample-locator-ci-badge]][sample-locator-ci]<br/>[![Latest Release][sample-locator-rel-badge]][sample-locator-rel] | [Sample Locator](https://samplelocator.bbmri.de) |
+| [searchbroker](https://github.com/samply/searchbroker)     | [Alexander Kiel][ak] | –                    | [![Build][searchbroker-ci-badge]][searchbroker-ci]<br/>[![Build][searchbroker-rel-badge]][searchbroker-rel]                  | [Sample Locator](https://samplelocator.bbmri.de) |
+| [share-client](https://github.com/samply/share-client)     | [David Juarez][dj]   | –                    | [![Build][share-client-ci-badge]][share-client-ci]<br/>[![Build][share-client-rel-badge]][share-client-rel]                  |
 
 ## Other Components
 
