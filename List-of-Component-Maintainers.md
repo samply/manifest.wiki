@@ -11,8 +11,8 @@
 | [blazectl](https://github.com/samply/blazectl)                                     | [Alexander Kiel][ak]    | –                    |
 | [icd-dictionary](https://github.com/samply/icd-dictionary)                         | [Alexander Kiel][ak]    | –                    |
 | [sample-locator](https://github.com/samply/sample-locator)                         | [Alexander Kiel][ak]    | [Thomas Köhler][tk]  | [![Build](https://github.com/samply/sample-locator/actions/workflows/ci.yml/badge.svg)](https://github.com/samply/sample-locator/actions/workflows/ci.yml) [![Latest Release](https://img.shields.io/github/v/release/samply/sample-locator)](https://github.com/samply/sample-locator/releases) | [Sample Locator](https://samplelocator.bbmri.de) |
-| [searchbroker](https://github.com/samply/searchbroker)                             | [Alexander Kiel][ak]    | –                    | [v8.5.1](https://github.com/samply/searchbroker/releases/tag/v8.5.1) (2022-09-27) | [Sample Locator](https://samplelocator.bbmri.de) |
-| [share-client](https://github.com/samply/share-client)                             | [David Juarez][dj]      | –                    |
+| [searchbroker](https://github.com/samply/searchbroker)                             | [Alexander Kiel][ak]    | –                    | [![Latest Release](https://img.shields.io/github/v/release/samply/searchbroker)](https://github.com/samply/searchbroker/releases) | [Sample Locator](https://samplelocator.bbmri.de) |
+| [share-client](https://github.com/samply/share-client)                             | [David Juarez][dj]      | [Latest Release](https://img.shields.io/github/v/release/samply/share-client)](https://github.com/samply/share-client/releases)                    |
 
 ## Other Components
 
