@@ -7,7 +7,7 @@
 | [adt2fhir](https://github.com/samply/adt2fhir)             | [Pierre Delpy][pd]   | –                    |
 | [bbmri-fhir-gen](https://github.com/samply/bbmri-fhir-gen) | [David Croft][dc].   | –                    |
 | [beam](https://github.com/samply/beam)                     | [Tobias Kussel][tk]  | [Martin Lablans][ml] |
-| [blaze](https://github.com/samply/blaze)                   | [Alexander Kiel][ak] | –                    | [![Build](https://github.com/samply/blaze/actions/workflows/build.yml/badge.svg)](https://github.com/samply/blaze/actions/workflows/build.yml) [![Latest Release](https://img.shields.io/github/v/release/samply/blaze)](https://github.com/samply/blaze/releases)                               |
+| [blaze](https://github.com/samply/blaze)                   | [Alexander Kiel][ak] | –                    | [![Build](https://github.com/samply/blaze/actions/workflows/build.yml/badge.svg)][blaze-ci] [![Latest Release](https://img.shields.io/github/v/release/samply/blaze)](https://github.com/samply/blaze/releases)                                                                                  |
 | [blazectl](https://github.com/samply/blazectl)             | [Alexander Kiel][ak] | –                    |
 | [icd-dictionary](https://github.com/samply/icd-dictionary) | [Alexander Kiel][ak] | –                    |
 | [sample-locator](https://github.com/samply/sample-locator) | [Alexander Kiel][ak] | [Thomas Köhler][tk]  | [![Build](https://github.com/samply/sample-locator/actions/workflows/ci.yml/badge.svg)](https://github.com/samply/sample-locator/actions/workflows/ci.yml) [![Latest Release](https://img.shields.io/github/v/release/samply/sample-locator)](https://github.com/samply/sample-locator/releases) | [Sample Locator](https://samplelocator.bbmri.de) |
@@ -55,10 +55,4 @@
 [mo]: <https://github.com/MLambarki>
 [tb]: <https://github.com/torbrenner>
 
-### [searchbroker-ui](https://github.com/samply/searchbroker-ui)
-* [Deniz T.](https://github.com/Zero5555)
-* [BjoernKrollGba](https://github.com/BjoernKrollGba)
-
-### [bridgehead-deployment](https://github.com/samply/bridgehead-deployment)
-*
-* [martinbreu](https://github.com/martinbreu)
+[blaze-ci]: <https://github.com/samply/blaze/actions/workflows/build.yml>
