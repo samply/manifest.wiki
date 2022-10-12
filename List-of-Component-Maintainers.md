@@ -27,7 +27,7 @@
 | [beam-enroll](https://github.com/samply/beam-enroll)                               | [Tobias Kussel][tk]     | [Martin Lablans][ml] |
 | [Beam-file-transfer](https://github.com/samply/Beam-file-transfer)                 | [Meet Bhatt][mb]        | –                    |
 | [blaze-quality-reporting-ui](https://github.com/samply/blaze-quality-reporting-ui) | [Alexander Kiel][ak]    | –                    |
-| [bridgehead](https://github.com/samply/bridgehead)                                 | [Patrick Skowronek][ps] | –                    |
+| [bridgehead](https://github.com/samply/bridgehead)                                 | [Patrick Skowronek][ps] | [Torben Brenner][tb] |
 | [dashboard-frontend](https://github.com/samply/dashboard-frontend)                 | [Patrick Skowronek][ps] | –                    |
 | [directory-sync](https://github.com/samply/directory-sync)                         | [David Croft][dc]       | –                    |
 | [exliquid](https://github.com/samply/exliquid)                                     | [Alexander Kiel][ak]    | –                    |
@@ -53,6 +53,7 @@
 [pd]: <https://github.com/PierreDelpy>
 [mb]: <https://github.com/meetb21397>
 [mo]: <https://github.com/MLambarki>
+[tb]: <https://github.com/torbenner>
 
 ### [searchbroker-ui](https://github.com/samply/searchbroker-ui)
 * [Deniz T.](https://github.com/Zero5555)
