@@ -8,7 +8,7 @@
 | [bbmri-fhir-gen](https://github.com/samply/bbmri-fhir-gen) | [David Croft][dc].   | –                    |
 | [beam](https://github.com/samply/beam)                     | [Tobias Kussel][tk]  | [Martin Lablans][ml] |
 | [blaze](https://github.com/samply/blaze)                   | [Alexander Kiel][ak] | –                    | [![Build][blaze-ci-badge]][blaze-ci]<br/>[![Latest Release][blaze-rel-badge]][blaze-rel]                                     |
-| [blazectl](https://github.com/samply/blazectl)             | [Alexander Kiel][ak] | –                    |
+| [blazectl](https://github.com/samply/blazectl)             | [Alexander Kiel][ak] | –                    | [![Build][blazectl-ci-badge]][blazectl-ci]<br/>[![Latest Release][blazectl-rel-badge]][blazectl-rel]                         |
 | [icd-dictionary](https://github.com/samply/icd-dictionary) | [Alexander Kiel][ak] | –                    |
 | [sample-locator](https://github.com/samply/sample-locator) | [Alexander Kiel][ak] | [Thomas Köhler][tk]  | [![Build][sample-locator-ci-badge]][sample-locator-ci]<br/>[![Latest Release][sample-locator-rel-badge]][sample-locator-rel] | [Sample Locator](https://samplelocator.bbmri.de) |
 | [searchbroker](https://github.com/samply/searchbroker)     | [Alexander Kiel][ak] | –                    | [![Build][searchbroker-ci-badge]][searchbroker-ci]<br/>[![Build][searchbroker-rel-badge]][searchbroker-rel]                  | [Sample Locator](https://samplelocator.bbmri.de) |
@@ -59,6 +59,11 @@
 [blaze-ci-badge]: <https://github.com/samply/blaze/actions/workflows/build.yml/badge.svg>
 [blaze-rel]: <https://github.com/samply/blaze/releases>
 [blaze-rel-badge]: <https://img.shields.io/github/v/release/samply/blaze>
+
+[blazectl-ci]: <https://github.com/samply/blazectl/actions/workflows/build.yml>
+[blazectl-ci-badge]: <https://github.com/samply/blazectl/actions/workflows/build.yml/badge.svg>
+[blazectl-rel]: <https://github.com/samply/blazectl/releases>
+[blazectl-rel-badge]: <https://img.shields.io/github/v/release/samply/blazectl>
 
 [sample-locator-ci]: <https://github.com/samply/sample-locator/actions/workflows/ci.yml>
 [sample-locator-ci-badge]: <https://github.com/samply/sample-locator/actions/workflows/ci.yml/badge.svg>
