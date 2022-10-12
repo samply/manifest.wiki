@@ -11,8 +11,8 @@
 | [blazectl](https://github.com/samply/blazectl)             | [Alexander Kiel][ak] | –                    |
 | [icd-dictionary](https://github.com/samply/icd-dictionary) | [Alexander Kiel][ak] | –                    |
 | [sample-locator](https://github.com/samply/sample-locator) | [Alexander Kiel][ak] | [Thomas Köhler][tk]  | [![Build][sample-locator-ci-badge]][sample-locator-ci] [![Latest Release][sample-locator-rel-badge]][sample-locator-rel] | [Sample Locator](https://samplelocator.bbmri.de) |
-| [searchbroker](https://github.com/samply/searchbroker)     | [Alexander Kiel][ak] | –                    | [![Build][searchbroker-rel-badge]][searchbroker-rel]                                                                     | [Sample Locator](https://samplelocator.bbmri.de) |
-| [share-client](https://github.com/samply/share-client)     | [David Juarez][dj]   | –                    | [![Build][share-client-rel-badge]][share-client-rel]                                                                     |
+| [searchbroker](https://github.com/samply/searchbroker)     | [Alexander Kiel][ak] | –                    | [![Build][searchbroker-ci-badge]][searchbroker-ci] [![Build][searchbroker-rel-badge]][searchbroker-rel]                  | [Sample Locator](https://samplelocator.bbmri.de) |
+| [share-client](https://github.com/samply/share-client)     | [David Juarez][dj]   | –                    | [![Build][share-client-ci-badge]][share-client-ci] [![Build][share-client-rel-badge]][share-client-rel]                  |
 
 ## Other Components
 
@@ -65,8 +65,12 @@
 [sample-locator-rel]: <https://github.com/samply/sample-locator/releases>
 [sample-locator-rel-badge]: <https://img.shields.io/github/v/release/samply/sample-locator>
 
+[searchbroker-ci]: <https://github.com/samply/searchbroker/actions/workflows/ci.yml>
+[searchbroker-ci-badge]: <https://github.com/samply/searchbroker/actions/workflows/ci.yml/badge.svg>
 [searchbroker-rel]: <https://github.com/samply/searchbroker/releases>
 [searchbroker-rel-badge]: <https://img.shields.io/github/v/release/samply/searchbroker>
 
+[share-client-ci]: <https://github.com/samply/share-client/actions/workflows/ci.yml>
+[share-client-ci-badge]: <https://github.com/samply/share-client/actions/workflows/ci.yml/badge.svg>
 [share-client-rel]: <https://github.com/samply/share-client/releases>
 [share-client-rel-badge]: <https://img.shields.io/github/v/release/samply/share-client>
