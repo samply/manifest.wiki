@@ -11,8 +11,8 @@
 | [blazectl](https://github.com/samply/blazectl)             | [Alexander Kiel][ak] | –                    |
 | [icd-dictionary](https://github.com/samply/icd-dictionary) | [Alexander Kiel][ak] | –                    |
 | [sample-locator](https://github.com/samply/sample-locator) | [Alexander Kiel][ak] | [Thomas Köhler][tk]  | [![Build][sample-locator-ci-badge]][sample-locator-ci] [![Latest Release][sample-locator-rel-badge]][sample-locator-rel] | [Sample Locator](https://samplelocator.bbmri.de) |
-| [searchbroker](https://github.com/samply/searchbroker)     | [Alexander Kiel][ak] | –                    | [![Build][searchbroker-ci-badge]][searchbroker-ci]                                                                       | [Sample Locator](https://samplelocator.bbmri.de) |
-| [share-client](https://github.com/samply/share-client)     | [David Juarez][dj]   | –                    | [![Build][share-client-ci-badge]][share-client-ci]                                                                       |
+| [searchbroker](https://github.com/samply/searchbroker)     | [Alexander Kiel][ak] | –                    | [![Build][searchbroker-rel-badge]][searchbroker-rel]                                                                     | [Sample Locator](https://samplelocator.bbmri.de) |
+| [share-client](https://github.com/samply/share-client)     | [David Juarez][dj]   | –                    | [![Build][share-client-rel-badge]][share-client-rel]                                                                     |
 
 ## Other Components
 
