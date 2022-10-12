@@ -2,12 +2,12 @@
 
 ## Current, Used Applications
 
-| Application                                                                        | Maintainer              | Deputy Maintainer    | Latest Release (Date) | Deploy Locations |
+| Application                                                                        | Maintainer              | Deputy Maintainer    | Badges | Deploy Locations |
 |------------------------------------------------------------------------------------|-------------------------|----------------------|------------------|---------------------|
 | [adt2fhir](https://github.com/samply/adt2fhir)                                     | [Pierre Delpy][pd]      | –                    |
 | [bbmri-fhir-gen](https://github.com/samply/bbmri-fhir-gen)                         | [David Croft][dc].      | –                    |
 | [beam](https://github.com/samply/beam)                                             | [Tobias Kussel][tk]     | [Martin Lablans][ml] |
-| [blaze](https://github.com/samply/blaze)                                           | [Alexander Kiel][ak]    | –                    | [![Latest Release](https://img.shields.io/github/v/release/samply/blaze)](https://github.com/samply/blaze/releases) [![Build](https://github.com/samply/blaze/actions/workflows/build.yml/badge.svg)](https://github.com/samply/blaze/actions/workflows/build.yml) |
+| [blaze](https://github.com/samply/blaze)                                           | [Alexander Kiel][ak]    | –                    | [![Build](https://github.com/samply/blaze/actions/workflows/build.yml/badge.svg)](https://github.com/samply/blaze/actions/workflows/build.yml) [![Latest Release](https://img.shields.io/github/v/release/samply/blaze)](https://github.com/samply/blaze/releases) |
 | [blazectl](https://github.com/samply/blazectl)                                     | [Alexander Kiel][ak]    | –                    |
 | [icd-dictionary](https://github.com/samply/icd-dictionary)                         | [Alexander Kiel][ak]    | –                    |
 | [sample-locator](https://github.com/samply/sample-locator)                         | [Alexander Kiel][ak]    | [Thomas Köhler][tk]  | [v2.4.0](https://github.com/samply/sample-locator/releases/tag/v2.4.0) (2022-09-21) [![Build](https://github.com/samply/sample-locator/actions/workflows/ci.yml/badge.svg)](https://github.com/samply/sample-locator/actions/workflows/ci.yml) | [Sample Locator](https://samplelocator.bbmri.de) |
