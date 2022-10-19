@@ -13,6 +13,7 @@
 | [sample-locator](https://github.com/samply/sample-locator) | [Alexander Kiel][ak] | [Thomas Köhler][tk]  | [![Build][sample-locator-ci-badge]][sample-locator-ci]<br/>[![Latest Release][sample-locator-rel-badge]][sample-locator-rel] | [Sample Locator](https://samplelocator.bbmri.de) |
 | [searchbroker](https://github.com/samply/searchbroker)     | [Alexander Kiel][ak] | –                    | [![Build][searchbroker-ci-badge]][searchbroker-ci]<br/>[![Build][searchbroker-rel-badge]][searchbroker-rel]                  | [Sample Locator](https://samplelocator.bbmri.de) |
 | [share-client](https://github.com/samply/share-client)     | [David Juarez][dj]   | –                    | [![Build][share-client-ci-badge]][share-client-ci]<br/>[![Build][share-client-rel-badge]][share-client-rel]                  |
+| [TransFAIR](https://github.com/samply/transfair)     | [Patrick Skowronek][ps]   | –                    |                                                                                                                               |
 
 ## Other Components
 
