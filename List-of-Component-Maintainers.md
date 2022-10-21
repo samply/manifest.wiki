@@ -5,7 +5,7 @@
 | Application                                                | Maintainer           | Deputy Maintainer    | Badges                                                                                                                       | Deploy Locations                                 |
 |------------------------------------------------------------|----------------------|----------------------|------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
 | [adt2fhir](https://github.com/samply/adt2fhir)             | [Pierre Delpy][pd]   | –                    |
-| [bbmri-fhir-gen](https://github.com/samply/bbmri-fhir-gen) | [David Croft][dc].   | –                    |
+| [bbmri-fhir-gen](https://github.com/samply/bbmri-fhir-gen) | [Alexander Kiel][ak] | [David Croft][dc]    |
 | [beam](https://github.com/samply/beam)                     | [Tobias Kussel][tk]  | [Martin Lablans][ml] | [![Build][beam-ci-badge]][beam-ci]                                                                                           |
 | [blaze](https://github.com/samply/blaze)                   | [Alexander Kiel][ak] | –                    | [![Build][blaze-ci-badge]][blaze-ci]<br/>[![Latest Release][blaze-rel-badge]][blaze-rel]                                     |
 | [blazectl](https://github.com/samply/blazectl)             | [Alexander Kiel][ak] | –                    | [![Build][blazectl-ci-badge]][blazectl-ci]<br/>[![Latest Release][blazectl-rel-badge]][blazectl-rel]                         |
@@ -30,7 +30,7 @@
 | [blaze-quality-reporting-ui](https://github.com/samply/blaze-quality-reporting-ui) | [Alexander Kiel][ak]    | –                    |
 | [bridgehead](https://github.com/samply/bridgehead)                                 | [Patrick Skowronek][ps] | [Torben Brenner][tb] |
 | [dashboard-frontend](https://github.com/samply/dashboard-frontend)                 | [Patrick Skowronek][ps] | –                    |
-| [directory-sync](https://github.com/samply/directory-sync)                         | [David Croft][dc]       | –                    |
+| [directory-sync](https://github.com/samply/directory-sync)                         | [Alexander Kiel][ak]    | [David Croft][dc]    |
 | [exliquid](https://github.com/samply/exliquid)                                     | [Alexander Kiel][ak]    | –                    |
 | [oncology-fhir-ig](https://github.com/samply/oncology-fhir-ig)                     | [Mohamed Lambarki][mo]  | –                    |
 | [sample-locator-deployment](https://github.com/samply/sample-locator-deployment)   | [David Croft][dc]       | –                    |
