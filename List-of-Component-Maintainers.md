@@ -13,6 +13,8 @@
 | [sample-locator](https://github.com/samply/sample-locator) | [Alexander Kiel][ak] | [Thomas Köhler][tk]  | [![Build][sample-locator-ci-badge]][sample-locator-ci]<br/>[![Latest Release][sample-locator-rel-badge]][sample-locator-rel] | [Sample Locator](https://samplelocator.bbmri.de) |
 | [searchbroker](https://github.com/samply/searchbroker)     | [Alexander Kiel][ak] | –                    | [![Build][searchbroker-ci-badge]][searchbroker-ci]<br/>[![Build][searchbroker-rel-badge]][searchbroker-rel]                  | [Sample Locator](https://samplelocator.bbmri.de) |
 | [share-client](https://github.com/samply/share-client)     | [David Juarez][dj]   | –                    | [![Build][share-client-ci-badge]][share-client-ci]<br/>[![Build][share-client-rel-badge]][share-client-rel]                  |
+| [teiler-ui](https://github.com/samply/teiler-ui)           | [David Juarez][dj]   | –                    |                                   |
+| [teiler-core](https://github.com/samply/teiler-core)       | [David Juarez][dj]   | –                    |                                   |
 | [TransFAIR](https://github.com/samply/transfair)     | [Patrick Skowronek][ps]   | –                    |                                                                                                                               |
 
 ## Other Components
@@ -34,8 +36,11 @@
 | [exliquid](https://github.com/samply/exliquid)                                     | [Alexander Kiel][ak]    | –                    |
 | [oncology-fhir-ig](https://github.com/samply/oncology-fhir-ig)                     | [Mohamed Lambarki][mo]  | –                    |
 | [sample-locator-deployment](https://github.com/samply/sample-locator-deployment)   | [David Croft][dc]       | –                    |
+| [bridgehead-deployment](https://github.com/samply/bridgehead-deployment)           | [David Croft][dc]       | –                    |
+| [mdr-deployment](https://github.com/samply/mdr-deployment)                         | [David Croft][dc]       | –                    |
 | [share-common](https://github.com/samply/share-common)                             | [David Juarez][dj]      | –                    |
 | [store-fhir-adapter](https://github.com/samply/store-fhir-adapter)                 | [Patrick Skowronek][ps] | –                    |
+| [bridgehead-forward-proxy](https://github.com/samply/bridgehead-forward-proxy)     | [Patrick Skowronek][ps] | –                    |
 | [templer](https://github.com/samply/templer)                                       | [Martin Lablans][ml]    | –                    |
 
 ## Private Deployment
