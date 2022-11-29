@@ -33,6 +33,7 @@
 | [bridgehead](https://github.com/samply/bridgehead)                                 | [Patrick Skowronek][ps] | [Torben Brenner][tb] |
 | [dashboard-frontend](https://github.com/samply/dashboard-frontend)                 | [Patrick Skowronek][ps] | –                    |
 | [directory-sync](https://github.com/samply/directory-sync)                         | [Alexander Kiel][ak]    | [David Croft][dc]    |
+| [docker-common](https://github.com/samply/docker-common)                           | [Torben Brenner][tb]    | –                    |
 | [exliquid](https://github.com/samply/exliquid)                                     | [Alexander Kiel][ak]    | –                    |
 | [oncology-fhir-ig](https://github.com/samply/oncology-fhir-ig)                     | [Mohamed Lambarki][mo]  | –                    |
 | [sample-locator-deployment](https://github.com/samply/sample-locator-deployment)   | [David Croft][dc]       | –                    |
