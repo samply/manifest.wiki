@@ -41,7 +41,7 @@
 | [mdr-deployment](https://github.com/samply/mdr-deployment)                         | [David Croft][dc]       | –                    |
 | [share-common](https://github.com/samply/share-common)                             | [David Juarez][dj]      | –                    |
 | [store-fhir-adapter](https://github.com/samply/store-fhir-adapter)                 | [Patrick Skowronek][ps] | –                    |
-| [bridgehead-forward-proxy](https://github.com/samply/bridgehead-forward-proxy)     | [Patrick Skowronek][ps] | –                    |
+| [bridgehead-forward-proxy](https://github.com/samply/bridgehead-forward-proxy)     | [Patrick Skowronek][ps] | [Torben Brenner][tb] |
 | [templer](https://github.com/samply/templer)                                       | [Martin Lablans][ml]    | –                    |
 
 ## Private Deployment
